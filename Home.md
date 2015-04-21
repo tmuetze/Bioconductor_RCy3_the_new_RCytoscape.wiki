@@ -1,6 +1,8 @@
 ###Missing functions which require a new implementation in CyREST
 
-Priority 1 means highest priority.
+Priority 1 means highest priority. A more detailed explanation can be found here: http://rcytoscape.systemsbiology.net/versions/current/index.html or here:
+https://github.com/tmuetze/Bioconductor_RCy3_the_new_RCytoscape/tree/master/man while the latter is more up-to-date.
+
 ##Priority 1
 * dockPanel
 * floatPanel
@@ -31,3 +33,7 @@ Priority 1 means highest priority.
 * clearMsg
 * getLayoutNameMapping (includes both the name of the layout as well as a short explanation, e.g.	`Inverted Self-Organizing Map Layout` [1] "isom")
 * msg
+
+
+List of all functions and their status:
+https://docs.google.com/spreadsheets/d/18kDntoAnRiMyxcd8jgZvyDDIA-4izdJoRUtoXEU7Fe0/edit?pli=1#gid=1432355538
