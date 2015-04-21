@@ -1,4 +1,4 @@
-###Bioconductor_RCy3_the_new_RCytoscape missing functions which require a new implementation in CyREST
+###Missing functions which require a new implementation in CyREST
 
 ##Priority 1
 * dockPanel
