@@ -1,5 +1,6 @@
 ###Missing functions which require a new implementation in CyREST
 
+Priority 1 means highest priority.
 ##Priority 1
 * dockPanel
 * floatPanel
@@ -9,7 +10,7 @@
 * hidePanel
 * selectFirstNeighborsOfSelectedNodes
 * showGraphicsDetails
-* getViewCoordinates
+* getViewCoordinates (this returns the top x coordinate, the bottom x coordiante, the top y coordinate and the bottom y coordinate)
 
 ##Priority 2
 * hideSelectedEdges
@@ -20,13 +21,13 @@
 * fitSelectedContent
 * hideAllPanels
 * hideNodes
-* raiseWindow
+* raiseWindow (brings the window/view in the foreground (if several ones are open and the one of interest is not at the top/in the foreground)
 * setTooltipDismissDelay
 * setTooltipInitialDelay
 * unhideAll
 * unhideNodes
 
 ##Priority 4
-clearMsg
-getLayoutNameMapping
-msg
+* clearMsg
+* getLayoutNameMapping (includes both the name of the layout as well as a short explanation, e.g.	`Inverted Self-Organizing Map Layout` [1] "isom")
+* msg
