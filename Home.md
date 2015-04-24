@@ -37,3 +37,9 @@ https://github.com/tmuetze/Bioconductor_RCy3_the_new_RCytoscape/tree/master/man 
 
 List of all functions and their status:
 https://docs.google.com/spreadsheets/d/18kDntoAnRiMyxcd8jgZvyDDIA-4izdJoRUtoXEU7Fe0/edit?pli=1#gid=1432355538
+
+
+
+Different questions:
+Could you please give an example of changing the NODE_CUSTOMGRAPHICS_1 visual property to use a custom image from the web, e.g. the Google logo?
+Would it be possible to get images of the network also as jpg and pdf, in addition to png?
