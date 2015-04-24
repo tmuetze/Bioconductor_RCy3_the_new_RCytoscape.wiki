@@ -43,3 +43,7 @@ https://docs.google.com/spreadsheets/d/18kDntoAnRiMyxcd8jgZvyDDIA-4izdJoRUtoXEU7
 Different questions:
 Could you please give an example of changing the NODE_CUSTOMGRAPHICS_1 visual property to use a custom image from the web, e.g. the Google logo?
 Would it be possible to get images of the network also as jpg and pdf, in addition to png?
+The "getSelectedNodes" does not work even though it follows the same format as other functions. Could it be that there is something wrong with the url: paste(obj@uri, version, "networks", net.SUID, "nodes?column=selected&query=true", sep="/")?
+
+Thank you so much for your help with the implementation!
+      
