@@ -33,6 +33,8 @@ https://github.com/tmuetze/Bioconductor_RCy3_the_new_RCytoscape/tree/master/man 
 * clearMsg
 * getLayoutNameMapping (includes both the name of the layout as well as a short explanation, e.g.	`Inverted Self-Organizing Map Layout` [1] "isom")
 * msg
+* setEdgeSourceArrowOpacityDirect (can we do this with the new Cytoscape?)
+* setEdgeTargetArrowOpacityDirect (can we do this with the new Cytoscape?)
 
 
 List of all functions and their status:
