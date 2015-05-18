@@ -36,6 +36,17 @@ https://github.com/tmuetze/Bioconductor_RCy3_the_new_RCytoscape/tree/master/man 
 * setEdgeSourceArrowOpacityDirect (can we do this with the new Cytoscape?)
 * setEdgeTargetArrowOpacityDirect (can we do this with the new Cytoscape?)
 
+## In addition,
+* could you please give an example of how to set a node image (for setNodeImageDirect)?
+* could we add a EDGE_SOURCE_ARROW_TRANSPARENCY (for setEdgeTargetArrowOpacityDirect) and the same for the target arrow?
+* Continuous mapping for the visual property EDGE_WIDTH requires a string rather than a double (for setEdgeLineWidthRule). Could this be changed to double please?
+* Could we get the visual property EDGE_LABEL_POSITION please (for setEdgeLabelPositionDirect)?
+* Is it possible that there is an API error in setCenter?
+
+resource.uri <- paste(obj@uri, version, "networks", net.suid, "views", view.SUID, "network/NETWORK_CENTER_X_LOCATION", sep="/")
+
+new.x.coordinate.JSON <- toJSON(list(list(visualProperty="NETWORK_CENTER_X_LOCATION", value=x))) for x and y
+
 
 List of all functions and their status:
 https://docs.google.com/spreadsheets/d/18kDntoAnRiMyxcd8jgZvyDDIA-4izdJoRUtoXEU7Fe0/edit?pli=1#gid=1432355538
