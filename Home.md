@@ -36,7 +36,7 @@ https://github.com/tmuetze/Bioconductor_RCy3_the_new_RCytoscape/tree/master/man 
 * setEdgeSourceArrowOpacityDirect (can we do this with the new Cytoscape?)
 * setEdgeTargetArrowOpacityDirect (can we do this with the new Cytoscape?)
 
-## In addition,
+## A few other questions
 * could you please give an example of changing the NODE_CUSTOMGRAPHICS_1 visual property to use a custom image from the web, e.g. the Google logo (for setNodeImageDirect)?
 * could we add a EDGE_SOURCE_ARROW_TRANSPARENCY (for setEdgeTargetArrowOpacityDirect) as visual property and the same for the target arrow?
 * Could we get the visual property EDGE_LABEL_POSITION please (for setEdgeLabelPositionDirect)?
@@ -59,6 +59,6 @@ https://docs.google.com/spreadsheets/d/18kDntoAnRiMyxcd8jgZvyDDIA-4izdJoRUtoXEU7
 
 Thank you so much for your help with the implementation!
 
-## For us to review:
+## For us to review
 * check setDefaultNodeShape and setNodeShapeRule prints error but executes fine
       
