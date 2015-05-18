@@ -45,6 +45,8 @@ https://github.com/tmuetze/Bioconductor_RCy3_the_new_RCytoscape/tree/master/man 
 * Would it be possible to get images of the network also as jpg and pdf, in addition to png (for saveImage)?
 * The "getSelectedNodes" does not work even though it follows the same format as other functions. Could it be possible that there is something wrong with the url: paste(obj@uri, version, "networks", net.SUID, "nodes?column=selected&query=true", sep="/")?
 * Currently it is only possible to save a network as cys and not as glm (for saveNetwork). Could we please add this feature?
+* For the function GET SUID LIST OF NETWORKS, it would be nice to also get the names/titles of the networks.
+* For CREATE A SUBNETWORK FROM SELECTED NODES AND EDGES, could we please pass in a name for the new network, such that the title will be the title that was passed in?
 * Is it possible that there is an API error in setCenter?
 
 resource.uri <- paste(obj@uri, version, "networks", net.suid, "views", view.SUID, "network/NETWORK_CENTER_X_LOCATION", sep="/")
@@ -56,4 +58,7 @@ List of all functions and their status:
 https://docs.google.com/spreadsheets/d/18kDntoAnRiMyxcd8jgZvyDDIA-4izdJoRUtoXEU7Fe0/edit?pli=1#gid=1432355538
 
 Thank you so much for your help with the implementation!
+
+## For us to review:
+* check setDefaultNodeShape and setNodeShapeRule prints error but executes fine
       
