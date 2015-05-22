@@ -47,6 +47,7 @@ https://github.com/tmuetze/Bioconductor_RCy3_the_new_RCytoscape/tree/master/man 
 * Currently it is only possible to save a network as cys and not as glm (for saveNetwork). Could we please add this feature?
 * For the function GET SUID LIST OF NETWORKS, it would be nice to also get the names/titles of the networks.
 * For CREATE A SUBNETWORK FROM SELECTED NODES AND EDGES, could we please pass in a name for the new network, such that the title will be the title that was passed in?
+* http://localhost:1234/v1/styles/default produces a 500, along with a view other visual styles.
 * Is it possible that there is an API error in setCenter?
 
 resource.uri <- paste(obj@uri, version, "networks", net.suid, "views", view.SUID, "network/NETWORK_CENTER_X_LOCATION", sep="/")
