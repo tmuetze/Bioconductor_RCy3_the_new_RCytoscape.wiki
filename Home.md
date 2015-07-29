@@ -1,42 +1,5 @@
-###Missing functions which require a new implementation in CyREST
+### A few questions regarding CyREST implementations
 
-Priority 1 means highest priority. A more detailed explanation can be found here: http://rcytoscape.systemsbiology.net/versions/current/index.html or here:
-https://github.com/tmuetze/Bioconductor_RCy3_the_new_RCytoscape/tree/master/man while the latter is more up-to-date.
-
-##Priority 1
-* dockPanel
-* floatPanel
-* getLayoutPropertyNames
-* getLayoutPropertyType
-* getLayoutPropertyValue
-* hidePanel
-* selectFirstNeighborsOfSelectedNodes
-* showGraphicsDetails
-* getViewCoordinates (this returns the top x coordinate, the bottom x coordiante, the top y coordinate and the bottom y coordinate)
-
-##Priority 2
-* hideSelectedEdges
-* hideSelectedNodes
-* setWindowSize
-
-##Priority 3
-* fitSelectedContent
-* hideAllPanels
-* hideNodes
-* raiseWindow (brings the window/view in the foreground (if several ones are open and the one of interest is not at the top/in the foreground)
-* setTooltipDismissDelay
-* setTooltipInitialDelay
-* unhideAll
-* unhideNodes
-
-##Priority 4
-* clearMsg
-* getLayoutNameMapping (includes both the name of the layout as well as a short explanation, e.g.	`Inverted Self-Organizing Map Layout` [1] "isom")
-* msg
-* setEdgeSourceArrowOpacityDirect (can we do this with the new Cytoscape?)
-* setEdgeTargetArrowOpacityDirect (can we do this with the new Cytoscape?)
-
-## A few other questions
 * could you please give an example of changing the NODE_CUSTOMGRAPHICS_1 visual property to use a custom image from the web, e.g. the Google logo (for setNodeImageDirect)?
 * could we add a EDGE_SOURCE_ARROW_TRANSPARENCY (for setEdgeTargetArrowOpacityDirect) as visual property and the same for the target arrow?
 * Could we get the visual property EDGE_LABEL_POSITION please (for setEdgeLabelPositionDirect)?
